@@ -1,6 +1,6 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
-  "productName": "PDF Tool",
+  "productName": "PDFusion",
   "version": "0.1.0",
   "identifier": "com.pdftool.desktop",
   "build": {
@@ -13,7 +13,7 @@
     "windows": [
       {
         "create": false,
-        "title": "PDF Tool",
+        "title": "PDFusion",
         "width": 1360,
         "height": 860,
         "minWidth": 1024,
